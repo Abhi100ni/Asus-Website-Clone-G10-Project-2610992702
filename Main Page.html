@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>ASUS</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+            transition-timing-function: linear;
+        }
+
+        body {
+            background-color: #ffffff;
+            color: #222222;
+        }
+
+        .menu {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 60px;
+            background-color: #ffffff;
+            border-bottom: 1px solid #e0e0e0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        .box1 {
+            font-size: 26px;
+            font-weight: bold;
+            letter-spacing: 3px;
+            color: #00539b;
+            text-decoration: none;
+        }
+
+        .box2 {
+            list-style: none;
+            display: flex;
+            gap: 28px;
+        }
+
+        .box2 a {
+            text-decoration: none;
+            color: #333333;
+            font-size: 14px;
+            font-weight: bold;
+            padding: 6px 4px;
+            transition: color 0.1s linear;
+        }
+
+        .box2 a:hover {
+            color: #00539b;
+            border-bottom: 2px solid #00539b;
+        }
+
+        .div1 {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+        }
+
+        .btn1 {
+            background-color: #00539b;
+            color: #ffffff;
+            text-decoration: none;
+            padding: 8px 18px;
+            border-radius: 4px;
+            font-size: 14px;
+            font-weight: bold;
+            transition: background-color 0.1s linear;
+        }
+
+        .btn1:hover {
+            background-color: #003a6e;
+        }
+
+        .mainbox1 {
+            background-color: #111111;
+            color: #ffffff;
+            height: 460px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0 80px;
+            background-image: linear-gradient(to right, #0d0d0d, #242424);
+        }
+
+        .box3 {
+            max-width: 520px;
+        }
+
+        .box3 h4 {
+            color: #76b900;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+            font-size: 14px;
+        }
+
+        .box3 h1 {
+            font-size: 42px;
+            margin-bottom: 15px;
+            line-height: 1.2;
+        }
+
+        .box3 p {
+            color: #cccccc;
+            font-size: 15px;
+            margin-bottom: 25px;
+            line-height: 1.5;
+        }
+
+        .btn2 {
+            display: inline-block;
+            padding: 12px 26px;
+            background-color: #ffffff;
+            color: #111111;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 14px;
+            border-radius: 3px;
+            transition: background-color 0.1s linear, color 0.1s linear;
+        }
+
+        .btn2:hover {
+            background-color: #00539b;
+            color: #ffffff;
+        }
+
+        .iamge1 {
+            width: 450px;
+            height: 300px;
+            border: 2px dashed #555555;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            background-color: #181818;
+        }
+
+        .iamge1 img {
+            max-width: 100%;
+            max-height: 100%;
+            object-fit: contain;
+        }
+
+        .bar1 {
+            display: flex;
+            justify-content: center;
+            gap: 80px;
+            padding: 25px 40px;
+            background-color: #f8f8f8;
+            border-bottom: 1px solid #e5e5e5;
+        }
+
+        .link1 {
+            text-decoration: none;
+            color: #333333;
+            font-size: 14px;
+            font-weight: bold;
+            padding: 8px 14px;
+            border-radius: 4px;
+            transition: background-color 0.1s linear, color 0.1s linear;
+        }
+
+        .link1:hover {
+            background-color: #e9eef5;
+            color: #00539b;
+        }
+
+        .hd1 {
+            text-align: center;
+            font-size: 28px;
+            margin: 50px 0 30px 0;
+            color: #111111;
+        }
+
+        .row1 {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 25px;
+            padding: 0 60px;
+        }
+
+        .box4 {
+            width: 360px;
+            background-color: #f9f9f9;
+            border: 1px solid #e6e6e6;
+            text-align: center;
+            padding-bottom: 20px;
+        }
+
+        .iamge2 {
+            width: 100%;
+            height: 200px;
+            background-color: #222222;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            margin-bottom: 15px;
+        }
+
+        .iamge2 img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            background-color: #ffffff;
+        }
+
+        .box4 h3 {
+            font-size: 16px;
+            color: #111111;
+            padding: 0 12px;
+        }
+
+        .box5 {
+            margin: 55px 60px 55px 60px;
+            background-color: #eeeeee;
+            padding: 35px 40px;
+            border: 1px solid #dcdcdc;
+            text-align: center;
+        }
+
+        .box5 h2 {
+            font-size: 30px;
+            margin-bottom: 25px;
+        }
+
+        .list1 {
+            display: flex;
+            justify-content: space-around;
+            margin-bottom: 20px;
+        }
+
+        .box6 {
+            background-color: #ffffff;
+            padding: 15px 20px;
+            width: 180px;
+            border: 1px solid #dddddd;
+        }
+
+        .box6 h4 {
+            font-size: 14px;
+            margin-bottom: 4px;
+        }
+
+        .box6 span {
+            font-size: 12px;
+            color: #555555;
+        }
+
+        .row2 {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 0 60px 60px 60px;
+        }
+
+        .box7 {
+            width: 265px;
+            background-color: #f7f7f7;
+            border: 1px solid #e5e5e5;
+            padding-bottom: 18px;
+        }
+
+        .iamge3 {
+            width: 100%;
+            height: 165px;
+            background-color: #2c3e50;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            margin-bottom: 12px;
+        }
+
+        .iamge3 img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            background-color: #ffffff;
+        }
+
+        .box7 h3 {
+            font-size: 15px;
+            padding: 0 14px;
+        }
+
+        footer {
+            background-color: #f2f2f2;
+            padding: 45px 60px 25px 60px;
+            border-top: 1px solid #dddddd;
+            color: #555555;
+        }
+
+        .foot1 {
+            display: flex;
+            justify-content: space-between;
+            padding-bottom: 35px;
+            border-bottom: 1px solid #d8d8d8;
+        }
+
+        .col1 h4 {
+            color: #222222;
+            font-size: 14px;
+            margin-bottom: 14px;
+        }
+
+        .col1 ul {
+            list-style: none;
+        }
+
+        .col1 li {
+            margin-bottom: 9px;
+        }
+
+        .col1 a {
+            text-decoration: none;
+            color: #666666;
+            font-size: 13px;
+            transition: color 0.1s linear;
+        }
+
+        .col1 a:hover {
+            color: #00539b;
+            text-decoration: underline;
+        }
+
+        .foot2 {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding-top: 20px;
+            font-size: 12px;
+        }
+
+        .foot3 a {
+            text-decoration: none;
+            color: #666666;
+            margin-left: 18px;
+        }
+
+        .foot3 a:hover {
+            color: #00539b;
+        }
+    </style>
+</head>
+<body>
+
+    <header class="menu">
+        <a href="#" class="box1">asus</a>
+        <ul class="box2">
+            <li><a href="#innovations">Products</a></li>
+            <li><a href="#aiot">AIoT solutons</a></li>
+            <li><a href="#innovations">Whats New</a></li>
+            <li><a href="#footer">Support</a></li>
+        </ul>
+        <div class="div1">
+            <a href="Contact page2.html" target="_blank" class="btn1">Contact us</a>
+        </div>
+    </header>
+
+    <section class="mainbox1">
+        <div class="box3">
+            <h4>NVIDIA geforce RTX</h4>
+            <h1>ROG strix GeForce RTX 4090 edtion</h1>
+            <p>Experiance next-gen ray tracing, AI-powerd DLSS graphics, and ultra-quiet axial-tech cooling enginered for gamers.</p>
+            <a href="#innovations" class="btn2">Explore Graphics cards</a>
+        </div>
+        <div class="iamge1">
+            <img src="IMAGES/image5.jpg" alt="ROG Strix RTX 4090">
+        </div>
+    </section>
+
+    <div class="bar1">
+        <a href="#" class="link1">Armoury crate</a>
+        <a href="#" class="link1">GPU Tweak III</a>
+        <a href="#" class="link1">GlideX app</a>
+        <a href="#" class="link1">MyASUS App</a>
+    </div>
+
+    <h2 class="hd1" id="innovations">Discover the Latest ASUS Innvations</h2>
+    <div class="row1">
+        <div class="box4">
+            <div class="iamge2"><img src="IMAGES/image8.jpg" alt="TUF RTX 5080"></div>
+            <h3>TUF Gaming GeForce RTX 5080</h3>
+        </div>
+        <div class="box4">
+            <div class="iamge2"><img src="IMAGES/image6.jpg" alt="TUF RTX 3060 Ti"></div>
+            <h3>TUF Gaming RTX 3060 Ti OC</h3>
+        </div>
+        <div class="box4">
+            <div class="iamge2"><img src="IMAGES/image7.jpg" alt="Dual RTX 3060 Ti"></div>
+            <h3>ASUS Dual GeForce RTX 3060 Ti</h3>
+        </div>
+        <div class="box4">
+            <div class="iamge2"><img src="IMAGES/image17.jpg" alt="Vivobook 14 Flip"></div>
+            <h3>Vivobook 14 Flip OLED edtion</h3>
+        </div>
+        <div class="box4">
+            <div class="iamge2"><img src="IMAGES/image16.jpg" alt="TUF Gaming Laptop"></div>
+            <h3>TUF Gaming Core 7 RTX 3050</h3>
+        </div>
+        <div class="box4">
+            <div class="iamge2"><img src="IMAGES/image15.jpg" alt="ROG Strix Laptop"></div>
+            <h3>ROG Strix RTX 5080 Laptop</h3>
+        </div>
+    </div>
+
+    <div class="box5">
+        <h2>Industrial Edge AI Solutons</h2>
+        <div class="list1">
+            <div class="box6">
+                <h4>Z790 Gaming</h4>
+                <span>WiFi7 board</span>
+            </div>
+            <div class="box6">
+                <h4>PRIME B860M-K</h4>
+                <span>Motherboard</span>
+            </div>
+            <div class="box6">
+                <h4>Z490-E Gaming</h4>
+                <span>ROG strix</span>
+            </div>
+            <div class="box6">
+                <h4>X99-E-10G WS</h4>
+                <span>Workstation box</span>
+            </div>
+            <div class="box6">
+                <h4>DGX Station</h4>
+                <span>AI Workstation</span>
+            </div>
+        </div>
+    </div>
+
+    <h2 class="hd1" id="aiot">Empower Your Buisness with AIOT solutons</h2>
+    <div class="row2">
+        <div class="box7">
+            <div class="iamge3"><img src="IMAGES/image9.jpg" alt="Radeon RX 7600 GPU"></div>
+            <h3>Dual Radeon RX 7600 GPU</h3>
+        </div>
+        <div class="box7">
+            <div class="iamge3"><img src="IMAGES/image6.jpg" alt="TUF RTX 3060 Ti GPU"></div>
+            <h3>TUF RTX 3060 Ti GPU</h3>
+        </div>
+        <div class="box7">
+            <div class="iamge3"><img src="IMAGES/image7.jpg" alt="Dual RTX 3060 Ti GPU"></div>
+            <h3>Dual RTX 3060 Ti GPU</h3>
+        </div>
+        <div class="box7">
+            <div class="iamge3"><img src="IMAGES/image14.jpg" alt="ASUS IoT Solutions"></div>
+            <h3>ASUS IoT Systems</h3>
+        </div>
+        <div class="box7">
+            <div class="iamge3"><img src="IMAGES/image12.jpg" alt="Z790 Motherboard"></div>
+            <h3>Z790 Gaming WiFi7</h3>
+        </div>
+        <div class="box7">
+            <div class="iamge3"><img src="IMAGES/image10.jpg" alt="PRIME B860M-K"></div>
+            <h3>PRIME B860M-K Board</h3>
+        </div>
+        <div class="box7">
+            <div class="iamge3"><img src="IMAGES/image4.png" alt="Tower Server"></div>
+            <h3>Tower Server System</h3>
+        </div>
+        <div class="box7">
+            <div class="iamge3"><img src="IMAGES/image3.png" alt="Workstation Tower"></div>
+            <h3>Workstation Tower</h3>
+        </div>
+    </div>
+
+    <footer id="footer">
+        <div class="foot1">
+            <div class="col1">
+                <h4>Community</h4>
+                <ul>
+                    <li><a href="#">ASUS VIP Program</a></li>
+                    <li><a href="#">Forums</a></li>
+                </ul>
+            </div>
+            <div class="col1">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">Downloads &amp; Drivers</a></li>
+                    <li><a href="#">Product Registration</a></li>
+                </ul>
+            </div>
+            <div class="col1">
+                <h4>Resource</h4>
+                <ul>
+                    <li><a href="#">Press Room</a></li>
+                    <li><a href="#">Videos</a></li>
+                </ul>
+            </div>
+            <div class="col1">
+                <h4>Company Information</h4>
+                <ul>
+                    <li><a href="#">About ASUS</a></li>
+                    <li><a href="Contact page2.html" target="_blank">Contact Information</a></li>
+                </ul>
+            </div>
+            <div class="col1">
+                <h4>More</h4>
+                <ul>
+                    <li><a href="#">Artificial Intelligence</a></li>
+                    <li><a href="#">ROG Wallpapers</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="foot2">
+            <p>&copy; ASUSTeK Computer Inc. All rights reserved.</p>
+            <div class="foot3">
+                <a href="#">Privacy Policy</a>
+                <a href="Contact page2.html" target="_blank">Contact Us</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
